@@ -19,14 +19,13 @@ Genomic science is accelerating — but fragmented data holds us back. GKS creat
 
 ---
 
-## GKS Products and Study Groups
+## GKS Products
 
 | | |
 |---|---|
 | ![VRS](img/VRS-1.png) | **Variation Representation Specification (VRS)**<br>VRS provides semantically precise representations of variation and leverages this design to enable federated identification of biomolecular variation with globally consistent and unique computed identifiers.<br><br>• [Documentation](https://vrs.ga4gh.org/en/latest/) and [Quick Start](https://vrs.ga4gh.org/en/latest/quickstart.html)<br>• [GitHub](https://github.com/ga4gh/vrs-python): vrs-python reference implementation<br>• [Get Involved!](https://www.ga4gh.org/product/variation-representation/) |
-| ![Cat-VRS](img/cat-vrs-transparent-bg.png) | **Categorical Variation Representation Specification (Cat-VRS)**<br>A standard for describing sets of related genetic variants in a way that computers can understand, compare, and use. Instead of focusing on individual mutations, Cat-VRS helps researchers, clinicians, and knowledgebases define broader categories — like *oncogenic KRAS mutations* or *loss-of-function variants in BRCA1* — using precise, modular building blocks called constraints.<br><br>• [Documentation](https://cat-vrs.ga4gh.org/en/latest/)<br>• [GitHub](https://github.com/ga4gh/cat-vrs): cat-vrs reference implementation<br>• [Get Involved!](https://www.ga4gh.org/product/categorical-variation-catvar/) |
+| ![Cat-VRS](img/cat-vrs-transparent-bg.png) | **Categorical Variation Representation Specification (Cat-VRS)**<br>A standard for describing sets of related genetic variants in a way that computers can understand, compare, and use. Instead of focusing on individual mutations, Cat-VRS helps researchers, clinicians, and knowledgebases define broader categories — like *oncogenic KRAS mutations* or *loss-of-function variants in BRCA1* — using precise, modular building blocks called constraints.<br><br>• [Documentation](https://cat-vrs.ga4gh.org/en/latest/) and [Quick Start](https://cat-vrs.ga4gh.org/en/latest/quickstart.html)<br>• [GitHub](https://github.com/ga4gh/cat-vrs): cat-vrs reference implementation<br>• [Get Involved!](https://www.ga4gh.org/product/categorical-variation-catvar/) |
 | ![VA](img/CatVRS-and-VA-Spec-story.png) | **Variant Annotation (VA)**<br>Annotations of genomic variants may assert knowledge about a variant's molecular consequence, impact on gene function, population frequency, pathogenicity, or impact on therapeutic response. These statements add to our shared understanding of the impact of certain genetic variants on human health and disease.<br><br>• [Documentation](https://va-spec.ga4gh.org/en/1.0/)<br>• [GitHub](https://github.com/ga4gh/va-spec): va-spec reference implementation<br>• [Get Involved!](https://www.ga4gh.org/product/variant-annotation/) |
-| ![SA](img/refget-2.0-feature-image-01-1.png) | **Sequence Annotation (SA)**<br>Researchers use sequence annotation to document detailed information about specific features on a DNA sequence. The SA specification aims to define an extensible, common model for describing specific genomic regions of interest.<br><br>• [Get Involved!](https://www.ga4gh.org/product/sequence-annotation) |
 
 ---
 
